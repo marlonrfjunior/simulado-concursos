@@ -1,0 +1,25 @@
+# Dependencies and local environment
+node_modules/
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+
+# Personal answer history stays local; the synthetic demo history is shareable.
+/answers.json
+/src/resources/courses/*/answers.json
+!/src/resources/courses/demo-fundamentos-si/answers.json
+/src/resources/courses/*/answers-*.tmp
+/src/resources/courses/*/questions-*.tmp
+/src/resources/courses/.creating-*/
+/data/courses/*/answers.json
+/data/courses/*/answers-*.tmp
+/data/courses/*/questions-*.tmp
+/data/courses/.creating-*/
+
+# Local/editor/build artifacts
+.DS_Store
+coverage/
+*.log

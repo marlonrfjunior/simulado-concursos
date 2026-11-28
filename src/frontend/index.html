@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Simulado</title>
+  <meta name="description" content="Simulados de preparação para concursos, com correção imediata e consolidado por domínio.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="site-brand">
+        <h1>Simulados</h1>
+        <p>Sua biblioteca de preparação.</p>
+        <p class="save-status" id="save-status" role="status"></p>
+      </div>
+      <a class="home-link" id="back-to-catalog" href="/" aria-label="Voltar à página inicial" title="Página inicial" hidden>
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <div class="tabbar">
+    <div class="wrap">
+      <div class="tablist" id="tablist" role="tablist" aria-label="Navegação principal"></div>
+    </div>
+  </div>
+
+  <main class="wrap" id="app" tabindex="-1">
+    <noscript><p class="empty">Este simulado precisa de JavaScript para funcionar.</p></noscript>
+  </main>
+
+  <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- O app carrega o banco JSON pelo servidor local. -->
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>

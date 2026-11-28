@@ -1,0 +1,101 @@
+{
+  "app": "demo-fundamentos-si",
+  "version": 2,
+  "savedAt": "2026-11-27T23:26:47.763Z",
+  "bankSignature": "1p3e15z",
+  "totalQuestions": 8,
+  "answers": {
+    "demo-fundamentos-si-exam-1-q001": {
+      "picked": [
+        "Entender necessidades, analisar e projetar, implementar, testar, disponibilizar e manter, revisitando etapas conforme o aprendizado."
+      ],
+      "correct": true,
+      "at": "2026-11-27T21:39:44.667Z",
+      "exam": 1,
+      "domain": 1,
+      "q": "Uma equipe está iniciando um sistema para atender a uma necessidade de usuários. Qual sequência representa melhor um ciclo de vida comum de "
+    },
+    "demo-fundamentos-si-exam-1-q002": {
+      "picked": [
+        "Eliminar a necessidade de definir objetivos, acompanhar riscos ou testar o sistema."
+      ],
+      "correct": false,
+      "at": "2026-11-27T21:38:44.667Z",
+      "exam": 1,
+      "domain": 1,
+      "q": "Uma equipe entrega pequenas partes do sistema, coleta comentários dos usuários e ajusta o próximo ciclo de trabalho. Qual é a principal vant"
+    },
+    "demo-fundamentos-si-exam-1-q003": {
+      "picked": [
+        "Integrar mudanças pequenas com frequência e executar verificações automatizadas para receber feedback rápido."
+      ],
+      "correct": true,
+      "at": "2026-11-27T21:37:44.667Z",
+      "exam": 1,
+      "domain": 2,
+      "q": "Uma equipe quer encontrar problemas de integração mais cedo. Qual prática caracteriza integração contínua?"
+    },
+    "demo-fundamentos-si-exam-1-q004": {
+      "picked": [
+        "Entrega contínua significa executar testes uma vez por ano; implantação contínua significa não testar."
+      ],
+      "correct": false,
+      "at": "2026-11-27T21:36:44.667Z",
+      "exam": 1,
+      "domain": 2,
+      "q": "Qual alternativa diferencia melhor entrega contínua de implantação contínua?"
+    },
+    "demo-fundamentos-si-exam-2-q001": {
+      "picked": [
+        "Registrar o esclarecimento, avaliar impacto e prioridade com as pessoas responsáveis pelo produto e atualizar o plano de trabalho."
+      ],
+      "correct": true,
+      "at": "2026-11-27T21:35:44.667Z",
+      "exam": 2,
+      "domain": 1,
+      "q": "Durante uma iteração, usuários esclarecem uma necessidade que não estava bem definida. O que a equipe deve fazer?"
+    },
+    "demo-fundamentos-si-exam-2-q002": {
+      "picked": [
+        "Investigar a falha, corrigir a causa ou ajustar a verificação com justificativa e manter o resultado visível antes de promover a mudança."
+      ],
+      "correct": true,
+      "at": "2026-11-27T21:34:44.667Z",
+      "exam": 2,
+      "domain": 2,
+      "q": "Uma verificação automatizada da esteira falha antes da publicação. Qual é a resposta mais adequada?"
+    },
+    "demo-fundamentos-si-exam-2-q003": {
+      "picked": [
+        "Extrair uma função coesa com responsabilidade clara e cobrir seu comportamento com testes."
+      ],
+      "correct": true,
+      "at": "2026-11-27T21:33:44.667Z",
+      "exam": 2,
+      "domain": 3,
+      "q": "Duas partes do sistema repetem a mesma regra de validação. Qual mudança tende a melhorar a manutenção sem criar abstrações desnecessárias?"
+    },
+    "demo-fundamentos-si-exam-2-q004": {
+      "picked": [
+        "Verificar somente a cor do botão em um navegador, sem executar a função."
+      ],
+      "correct": false,
+      "at": "2026-11-27T21:32:44.667Z",
+      "exam": 2,
+      "domain": 3,
+      "q": "O que melhor caracteriza um teste unitário para uma função de cálculo?"
+    }
+  },
+  "removed": {},
+  "knownIds": [
+    "demo-fundamentos-si-exam-1-q001",
+    "demo-fundamentos-si-exam-1-q002",
+    "demo-fundamentos-si-exam-1-q003",
+    "demo-fundamentos-si-exam-1-q004",
+    "demo-fundamentos-si-exam-2-q001",
+    "demo-fundamentos-si-exam-2-q002",
+    "demo-fundamentos-si-exam-2-q003",
+    "demo-fundamentos-si-exam-2-q004"
+  ],
+  "legacyMigrated": true
+}

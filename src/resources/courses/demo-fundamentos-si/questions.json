@@ -1,0 +1,171 @@
+{
+  "configuracao": {
+    "id": "demo-fundamentos-si",
+    "titulo": "Fundamentos de Sistemas de Informação",
+    "nomeProva": "Trilha demonstrativa de Fundamentos de SI",
+    "descricao": "Curso fictício sobre projetos de SI, esteiras de desenvolvimento, programação e qualidade de software.",
+    "banca": "Material autoral para demonstração",
+    "tipoProva": "Trilha demonstrativa",
+    "idioma": "Português (Brasil)",
+    "dificuldade": "Introdutória",
+    "questoesPorSimulado": 4,
+    "alternativasPorQuestao": 4,
+    "preferenciaRespostas": "Resposta única",
+    "contextoEstudo": "Exemplo fictício para apresentar as funcionalidades da aplicação. As questões são autorais e não pertencem a uma prova oficial.",
+    "conteudoProgramatico": "Ciclo de vida e gestão de projetos de sistemas de informação; desenvolvimento iterativo; integração contínua e entrega de software; programação modular; testes e qualidade.",
+    "fontesAutorizadas": "Questões autorais e conceituais, criadas para demonstração. O curso não corresponde a edital, certificação ou prova oficial e não reproduz questões de terceiros.",
+    "conteudosEvitar": "Não tratar esta trilha como conteúdo oficial de uma certificação ou como substituto de documentação técnica atualizada.",
+    "tiposQuestoes": [
+      {
+        "descricao": "Aplicação de conceitos em situações práticas",
+        "percentual": 70
+      },
+      {
+        "descricao": "Compreensão de conceitos e processos",
+        "percentual": 30
+      }
+    ],
+    "notaCorte": null,
+    "tempoProvaMinutos": 15,
+    "modalidadeProva": "Treino local demonstrativo",
+    "versaoGuiaExame": "Demonstração 1.0",
+    "dataVigenciaGuia": "Não se aplica — curso fictício",
+    "perfilCandidato": "Pessoa que deseja conhecer a interface e praticar fundamentos de projetos e desenvolvimento de sistemas."
+  },
+  "dominios": {
+    "1": {
+      "nome": "Ciclo de vida e projetos de SI",
+      "peso": 35
+    },
+    "2": {
+      "nome": "Esteira de desenvolvimento e entrega",
+      "peso": 35
+    },
+    "3": {
+      "nome": "Programação, testes e qualidade",
+      "peso": 30
+    }
+  },
+  "questoes": [
+    {
+      "exam": 1,
+      "domain": 1,
+      "q": "Uma equipe está iniciando um sistema para atender a uma necessidade de usuários. Qual sequência representa melhor um ciclo de vida comum de desenvolvimento, sem pressupor que todas as etapas ocorram apenas uma vez?",
+      "ok": [
+        "Entender necessidades, analisar e projetar, implementar, testar, disponibilizar e manter, revisitando etapas conforme o aprendizado."
+      ],
+      "no": [
+        "Programar todo o sistema, publicar e só então descobrir quais necessidades deveria atender.",
+        "Testar antes de definir qualquer requisito e encerrar o trabalho assim que o código compilar.",
+        "Concluir a manutenção antes da implantação e impedir mudanças após o primeiro planejamento."
+      ],
+      "why": "Projetos de software costumam passar por entendimento de necessidades, análise, projeto, implementação, testes, implantação e manutenção. Em abordagens iterativas, o aprendizado pode levar a revisitar etapas.",
+      "id": "demo-fundamentos-si-exam-1-q001"
+    },
+    {
+      "exam": 1,
+      "domain": 1,
+      "q": "Uma equipe entrega pequenas partes do sistema, coleta comentários dos usuários e ajusta o próximo ciclo de trabalho. Qual é a principal vantagem dessa abordagem iterativa?",
+      "ok": [
+        "Obter feedback frequente e ajustar prioridades antes de investir em partes ainda não validadas."
+      ],
+      "no": [
+        "Eliminar a necessidade de definir objetivos, acompanhar riscos ou testar o sistema.",
+        "Garantir que nenhum requisito poderá mudar depois da primeira entrega.",
+        "Substituir toda comunicação com usuários por decisões exclusivamente técnicas."
+      ],
+      "why": "Ciclos curtos de trabalho permitem avaliar incrementos, aprender com o feedback e ajustar prioridades. Eles não eliminam planejamento, comunicação ou testes.",
+      "id": "demo-fundamentos-si-exam-1-q002"
+    },
+    {
+      "exam": 1,
+      "domain": 2,
+      "q": "Uma equipe quer encontrar problemas de integração mais cedo. Qual prática caracteriza integração contínua?",
+      "ok": [
+        "Integrar mudanças pequenas com frequência e executar verificações automatizadas para receber feedback rápido."
+      ],
+      "no": [
+        "Manter alterações isoladas por longos períodos e integrá-las somente antes da publicação.",
+        "Executar testes apenas manualmente depois que o sistema estiver em produção.",
+        "Publicar cada alteração sem compilar ou verificar o resultado."
+      ],
+      "why": "Integração contínua incentiva integrar mudanças com frequência e automatizar etapas como compilação e testes para detectar incompatibilidades mais cedo.",
+      "id": "demo-fundamentos-si-exam-1-q003"
+    },
+    {
+      "exam": 1,
+      "domain": 2,
+      "q": "Qual alternativa diferencia melhor entrega contínua de implantação contínua?",
+      "ok": [
+        "Na entrega contínua, o software é mantido pronto para publicação, que pode depender de uma decisão; na implantação contínua, mudanças aprovadas pelo fluxo são publicadas automaticamente em produção."
+      ],
+      "no": [
+        "Entrega contínua significa executar testes uma vez por ano; implantação contínua significa não testar.",
+        "Entrega contínua trata apenas de escrever código; implantação contínua trata apenas de planejar requisitos.",
+        "Os termos significam que todo sistema precisa publicar mudanças diretamente, sem controles ou aprovações."
+      ],
+      "why": "Entrega contínua mantém versões em condição de serem publicadas, enquanto implantação contínua automatiza a publicação em produção quando as verificações definidas são aprovadas.",
+      "id": "demo-fundamentos-si-exam-1-q004"
+    },
+    {
+      "exam": 2,
+      "domain": 1,
+      "q": "Durante uma iteração, usuários esclarecem uma necessidade que não estava bem definida. O que a equipe deve fazer?",
+      "ok": [
+        "Registrar o esclarecimento, avaliar impacto e prioridade com as pessoas responsáveis pelo produto e atualizar o plano de trabalho."
+      ],
+      "no": [
+        "Ignorar o feedback, pois qualquer requisito se torna imutável depois do início do projeto.",
+        "Adicionar a mudança sem avaliar prazo, escopo ou dependências.",
+        "Descartar todo o trabalho anterior e reiniciar o projeto sem análise."
+      ],
+      "why": "Requisitos podem ser refinados. A equipe deve compreender a mudança e avaliar seu impacto e prioridade, em vez de aceitá-la ou rejeitá-la sem análise.",
+      "id": "demo-fundamentos-si-exam-2-q001"
+    },
+    {
+      "exam": 2,
+      "domain": 2,
+      "q": "Uma verificação automatizada da esteira falha antes da publicação. Qual é a resposta mais adequada?",
+      "ok": [
+        "Investigar a falha, corrigir a causa ou ajustar a verificação com justificativa e manter o resultado visível antes de promover a mudança."
+      ],
+      "no": [
+        "Ignorar todas as falhas futuras para que a esteira termine mais rápido.",
+        "Apagar o registro da falha e publicar sem avaliar o impacto.",
+        "Desativar permanentemente os testes sempre que uma mudança não passar."
+      ],
+      "why": "A esteira deve tornar os resultados visíveis para orientar decisões. Uma falha precisa ser investigada; uma verificação só deve ser alterada com entendimento e justificativa.",
+      "id": "demo-fundamentos-si-exam-2-q002"
+    },
+    {
+      "exam": 2,
+      "domain": 3,
+      "q": "Duas partes do sistema repetem a mesma regra de validação. Qual mudança tende a melhorar a manutenção sem criar abstrações desnecessárias?",
+      "ok": [
+        "Extrair uma função coesa com responsabilidade clara e cobrir seu comportamento com testes."
+      ],
+      "no": [
+        "Duplicar a regra em mais lugares para que cada tela possa alterá-la de forma independente.",
+        "Criar uma classe base genérica para todos os componentes, mesmo sem comportamento comum.",
+        "Remover a validação e depender de que os usuários sempre informem dados válidos."
+      ],
+      "why": "Uma função coesa pode reduzir duplicação quando representa uma regra compartilhada. A extração deve refletir uma responsabilidade real, sem abstrações sem necessidade.",
+      "id": "demo-fundamentos-si-exam-2-q003"
+    },
+    {
+      "exam": 2,
+      "domain": 3,
+      "q": "O que melhor caracteriza um teste unitário para uma função de cálculo?",
+      "ok": [
+        "Fornecer entradas controladas e verificar se a função produz os resultados esperados para casos relevantes."
+      ],
+      "no": [
+        "Verificar somente a cor do botão em um navegador, sem executar a função.",
+        "Testar o sistema inteiro com serviços externos reais em toda execução.",
+        "Confirmar apenas que o arquivo da função existe, sem avaliar seu comportamento."
+      ],
+      "why": "Um teste unitário verifica uma unidade pequena de comportamento com entradas e resultados esperados. Testes de integração e de interface cobrem outras fronteiras do sistema.",
+      "id": "demo-fundamentos-si-exam-2-q004"
+    }
+  ]
+}

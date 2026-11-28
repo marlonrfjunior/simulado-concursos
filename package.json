@@ -1,0 +1,18 @@
+{
+  "name": "simulado-concursos",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/backend/server.js",
+    "check": "node --check src/backend/server.js && node --check src/backend/api-router.js && node --check src/backend/http-utils.js && node --check src/backend/controllers/course-controller.js && node --check src/backend/models/course-store.js && node --check src/backend/models/course-validation.js && node --check src/backend/models/edital.js && node --check src/frontend/app.mjs && node --check src/frontend/controllers/app-controller.mjs && node --check src/frontend/controllers/navigation-controller.mjs && node --check src/frontend/models/answer-model.mjs && node --check src/frontend/models/course-model.mjs && node --check src/frontend/models/question-bank-model.mjs && node --check src/frontend/models/summary-model.mjs && node --check src/frontend/services/course-api.mjs && node --check src/frontend/services/history-actions.mjs && node --check src/frontend/views/catalog-view.mjs && node --check src/frontend/views/course-creation-view.mjs && node --check src/frontend/views/course-creation-fields.mjs && node --check src/frontend/views/course-review-editor.mjs && node --check src/frontend/views/exam-addition-view.mjs && node --check src/frontend/views/exam-view.mjs && node --check src/frontend/views/history-view.mjs && node --check src/frontend/views/notices-view.mjs && node --check src/frontend/views/question-card-view.mjs && node --check src/frontend/views/summary-view.mjs && node --check src/frontend/shared/utils/dom-utils.mjs",
+    "test:unit": "node --test test/unit/backend/*.test.js test/unit/frontend/*.test.js test/unit/frontend/*.test.mjs",
+    "test:integration": "node --test test/integration/backend/*.test.js test/integration/frontend/*.test.js",
+    "test:e2e": "node --test test/e2e/*.test.js",
+    "test:smoke": "node --test test/smoke/backend/*.test.js test/smoke/frontend/*.test.js",
+    "test": "npm run test:unit && npm run test:integration && npm run test:e2e && npm run test:smoke",
+    "verify": "npm run check && npm test"
+  }
+}
